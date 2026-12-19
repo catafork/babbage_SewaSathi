@@ -1,0 +1,193 @@
+{
+  "snapshot": "2026-12-19",
+  "service_families": 17,
+  "national_reference": "https://www.sthaniya.gov.np/gis/",
+  "districts": 77,
+  "municipalities": 753,
+  "national_wards": 6743,
+  "municipalities_with_ward_leads": 190,
+  "municipalities_with_directory_lead": 536,
+  "ward_leads": 946,
+  "shared_or_conflicting": 64,
+  "minimum_wards_without_direct_record": 5765,
+  "rows_by_type": {
+    "DAO": 77,
+    "AAO": 86,
+    "DP": 107,
+    "IRD": 84,
+    "IRDcontact": 47,
+    "SSF": 6,
+    "NEAregional": 10,
+    "NEA": 130,
+    "NWSC2079": 6,
+    "TMO": 3,
+    "ward": 32,
+    "EC": 37,
+    "NWSC2021": 14,
+    "bankLocator": 19,
+    "S02": 1,
+    "S03 S07 S08 S09": 1,
+    "S10": 1,
+    "S17": 1,
+    "bank": 879,
+    "NBL": 237,
+    "TMOlead": 27
+  },
+  "bank_directory_rows": {
+    "Rastriya Banijya": 315,
+    "Kumari": 24,
+    "Prabhu": 295,
+    "Everest": 132,
+    "Nepal SBI": 113,
+    "Nepal Bank": 237
+  },
+  "field_presence_by_type": {
+    "DAO": {
+      "address": 0,
+      "contact": 77,
+      "hours": 77,
+      "phone": 0,
+      "email": 0
+    },
+    "AAO": {
+      "address": 0,
+      "contact": 76,
+      "hours": 78,
+      "phone": 0,
+      "email": 0
+    },
+    "DP": {
+      "address": 107,
+      "contact": 0,
+      "hours": 0,
+      "phone": 107,
+      "email": 105
+    },
+    "IRD": {
+      "address": 84,
+      "contact": 0,
+      "hours": 0,
+      "phone": 0,
+      "email": 0
+    },
+    "IRDcontact": {
+      "address": 47,
+      "contact": 0,
+      "hours": 0,
+      "phone": 47,
+      "email": 47
+    },
+    "SSF": {
+      "address": 6,
+      "contact": 0,
+      "hours": 0,
+      "phone": 6,
+      "email": 6
+    },
+    "NEAregional": {
+      "address": 0,
+      "contact": 0,
+      "hours": 0,
+      "phone": 9,
+      "email": 10
+    },
+    "NEA": {
+      "address": 0,
+      "contact": 0,
+      "hours": 0,
+      "phone": 129,
+      "email": 130
+    },
+    "NWSC2079": {
+      "address": 0,
+      "contact": 0,
+      "hours": 0,
+      "phone": 6,
+      "email": 0
+    },
+    "TMO": {
+      "address": 3,
+      "contact": 0,
+      "hours": 0,
+      "phone": 3,
+      "email": 3
+    },
+    "ward": {
+      "address": 32,
+      "contact": 0,
+      "hours": 0,
+      "phone": 32,
+      "email": 0
+    },
+    "EC": {
+      "address": 37,
+      "contact": 0,
+      "hours": 0,
+      "phone": 37,
+      "email": 37
+    },
+    "NWSC2021": {
+      "address": 0,
+      "contact": 0,
+      "hours": 0,
+      "phone": 14,
+      "email": 0
+    },
+    "bankLocator": {
+      "address": 0,
+      "contact": 0,
+      "hours": 0,
+      "phone": 0,
+      "email": 0
+    },
+    "S02": {
+      "address": 1,
+      "contact": 0,
+      "hours": 0,
+      "phone": 1,
+      "email": 1
+    },
+    "S03 S07 S08 S09": {
+      "address": 1,
+      "contact": 0,
+      "hours": 0,
+      "phone": 1,
+      "email": 1
+    },
+    "S10": {
+      "address": 1,
+      "contact": 0,
+      "hours": 0,
+      "phone": 0,
+      "email": 0
+    },
+    "S17": {
+      "address": 1,
+      "contact": 0,
+      "hours": 0,
+      "phone": 1,
+      "email": 0
+    },
+    "bank": {
+      "address": 878,
+      "contact": 0,
+      "hours": 0,
+      "phone": 830,
+      "email": 315
+    },
+    "NBL": {
+      "address": 234,
+      "contact": 0,
+      "hours": 0,
+      "phone": 223,
+      "email": 0
+    },
+    "TMOlead": {
+      "address": 0,
+      "contact": 0,
+      "hours": 0,
+      "phone": 17,
+      "email": 17
+    }
+  }
+}
